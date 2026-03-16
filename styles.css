@@ -1,0 +1,230 @@
+/* =========================
+   Global reset & base setup
+   ========================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* =========================
+   Base document styles
+   ========================= */
+
+body {
+  color: #404040;
+  font-family: "Source Sans Pro", sans-serif;
+  margin: 0;
+}
+
+/* =========================
+   Typography
+   ========================= */
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 400;
+}
+
+h2 {
+  font-size: 2.25rem;
+  margin: 0.167em 0;
+}
+
+p,
+small {
+  font-size: 1.125rem;
+  line-height: 1.35;
+  margin: 1em auto;
+}
+
+/* =========================
+   Text modifiers & labels
+   ========================= */
+
+.beta-text {
+  font-weight: 900;
+}
+
+.subheading {
+  color: #575757;
+  font-weight: 900;
+  margin-bottom: 0.5em;
+}
+
+.beta-text,
+.top-text,
+.subheading {
+  text-transform: uppercase;
+}
+
+.top-text {
+  border-top: 5px solid currentColor;
+  font-size: 0.875rem;
+  font-weight: 900;
+  margin: 0 auto;
+  order: -1;
+  padding-top: 0.25em;
+}
+
+.fine-print {
+  color: #858585;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+}
+
+/* =========================
+   Flex containers
+   ========================= */
+
+.intro,
+.main-content {
+  display: flex;
+  flex-direction: column;
+  padding-left: 2em;
+  padding-right: 2em;
+}
+
+/* =========================
+   Intro / hero section
+   ========================= */
+
+.intro {
+  background: #9480e4 url("images/intro-bg.jpg");
+  background-blend-mode: soft-light;
+  background-position: bottom right;
+  background-size: cover;
+  color: #fff;
+  justify-content: space-between;
+  min-height: 250px;
+  padding-bottom: 1.5em;
+  text-align: center;
+  text-shadow: 2px 2px 4px #7357e6;
+}
+
+/* =========================
+   Main content layout
+   ========================= */
+
+.main-content {
+  align-items: center;
+  padding-top: 2.5em;
+}
+
+/* =========================
+   Avatar / image handling
+   ========================= */
+
+.container-img-main {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  width: 120px;
+}
+
+.img-main {
+  border-radius: 50%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 60% 10%;
+  width: 100%;
+}
+
+/* =========================
+   Text width constraints
+   ========================= */
+
+.main-content p,
+form {
+  max-width: 450px;
+}
+
+/* =========================
+   Form base styles
+   ========================= */
+
+input,
+button {
+  border-radius: 5px;
+  font-family: inherit;
+  width: 100%;
+}
+
+input {
+  border: 2px solid #d1d5db;
+  margin-bottom: 0.75em;
+  padding: 0.5em;
+}
+
+input:focus {
+  background-color: #e6e8ec;
+  border-color: #8a71ec;
+  outline: none;
+}
+
+/* =========================
+   Buttons
+   ========================= */
+
+.btn {
+  border: none;
+  cursor: pointer;
+  font-weight: 900;
+  letter-spacing: 1px;
+  outline: none;
+  padding: 1em 0;
+  text-transform: uppercase;
+}
+
+.btn-primary {
+  background-color: #5a3aae;
+  color: white;
+  margin-top: 1em;
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  background-color: #6648b1b1;
+  border: none;
+  text-shadow: 2px 2px 4px #5a3aae;
+}
+
+.btn-primary:focus-visible {
+  box-shadow: 0 0 0 3px #5a3aae;
+}
+
+/* =========================
+   Responsive layout
+   ========================= */
+
+@media (min-width: 576px) {
+  body {
+    display: flex;
+  }
+
+  h1 {
+    font-size: 5vw;
+  }
+
+  h2 {
+    font-size: 2.625rem;
+  }
+
+  .beta-text {
+    font-size: 1.25rem;
+  }
+
+  .intro,
+  .main-content {
+    width: 50%;
+  }
+
+  .intro {
+    min-height: 100vh;
+  }
+
+  .main-content {
+    justify-content: center;
+    padding-top: 0;
+  }
+}

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Scrimbafy Me!</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="./images/favicon/scrimbafy-favicon.png" />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link href="styles.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <header class="intro">
+      <h1>
+        Turn <strong>your picture</strong> into an iconic
+        <strong>Scrimba avatar</strong>
+      </h1>
+      <span class="beta-text">Currently in Beta</span>
+      <p class="top-text">Powered by Scrimba</p>
+    </header>
+
+    <main class="main-content">
+      <div class="container-img-main">
+        <img
+          class="img-main"
+          src="images/avatar.png"
+          alt="My Scrimba avatar."
+        />
+      </div>
+
+      <h2>Scrimbafy.me</h2>
+      <span class="subheading">Liven up your profile pic</span>
+
+      <p>
+        The colorful and iconic Scrimba avatars are no longer just for members
+        of the Scrimba team and its Avengers-caliber group of code reviewers.
+        You can Scrimbafy your photo today!
+      </p>
+
+      <form>
+        <input
+          type="text"
+          required
+          placeholder="Name"
+          aria-label="Name"
+          autocomplete="name"
+        />
+        <input
+          type="email"
+          required
+          placeholder="Email"
+          aria-label="Email"
+          autocomplete="email"
+        />
+        <input
+          type="file"
+          required
+          accept="image/png, image/jpeg"
+          aria-label="Choose file"
+        />
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+      <small class="fine-print">
+        We'll never share your information without permission
+      </small>
+    </main>
+  </body>
+</html>
